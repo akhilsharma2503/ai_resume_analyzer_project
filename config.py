@@ -1,0 +1,6 @@
+import os
+
+UPLOAD_FOLDER = "static/uploads"
+ALLOWED_EXTENSIONS = {"pdf", "docx"}
+
+OPENAI_API_KEY = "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"
